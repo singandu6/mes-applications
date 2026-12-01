@@ -1,10 +1,5 @@
 package com.example.test
 
-//2. Deuxieme coding exercice
-//Utiliser une boucle pour calculer le factoriel d'un
-//nombre soit n! = n * (n - 1)!.
-//verifier que votre algorithme est correcte avec 5!
-//par ex.
 fun factoriel(n: Int): Long {
     require(n >= 0) { "Le nombre doit être supérieur ou égal à 0." }
 
